@@ -21,7 +21,7 @@ Pictr is a Flickr clone, which is a social media application with a strong focus
         3. See all starred photos
         4. Link to upgrade to Pictr pro, with add block above it. 
 
-** 4. Alternate pages (11/24/2021, 2 days)** 
+**4. Alternate pages (11/24/2021, 2 days)** 
 
 * Create page allowing user to post a photo with a message. 
 * Show pages for individual photos, all uploads, and all starred
