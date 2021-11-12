@@ -5,7 +5,7 @@ Pictr is a Flickr clone, which is a social media application with a strong focus
 
 **1. Hosting on Heroku (11/17/2021)**
 
-**2. User Authentication (11/18/2021, 2 days) **
+**2. User Authentication (11/18/2021, 2 days)**
 
 * User sign up, sign in, sign out
 * Users must sign in to use any features
