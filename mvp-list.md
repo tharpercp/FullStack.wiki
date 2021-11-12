@@ -16,6 +16,7 @@ Pictr is a Flickr clone, a social media application with a strong focus on the a
 
 * Landing page for users after login
 * Navigation bar:  
+
         1. Log out
 
         2. Post a photo
