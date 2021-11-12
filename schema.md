@@ -9,3 +9,17 @@
 | session token   | string    | not null, unique true, indexed  |
 | created at      | datetime  | not null                        |
 | updated at      | datetime  | not null                        |
+
+
+***
+### Posts
+
+***
+| column name | data type | details           |
+|-------------|-----------|-------------------|
+| id          | integer   | primary key       |
+| img_link    | string    | not null          |
+| author_id   | integer   | not null, indexed |
+| body        | string    | not null          |
+| created_at  | datetime  | not null          |
+| updated_at  | datetime  | not null          |
