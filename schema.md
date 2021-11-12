@@ -34,3 +34,17 @@
 | user_id     	| integer   	| not null, indexed 	|
 | created_at  	| datetime  	| not null          	|
 | updated_at  	| datetime  	| not null          	|
+
+
+### Comments
+
+***
+
+| column name 	| data type 	| details           	|
+|-------------	|-----------	|-------------------	|
+| id          	| integer   	| primary key       	|
+| body        	| string    	| not null          	|
+| user_id     	| integer   	| not null, indexed 	|
+| post_id     	| integer   	| not null, indexed 	|
+| created_at  	| datetime  	| not null          	|
+| updated_at  	| datetime  	| not null          	|
