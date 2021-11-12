@@ -1,6 +1,6 @@
 ### MVP List
 
-Pictr is a Flickr clone, which is a social media application with a strong focus on the art of photography. Users can share, tag, like, and comment with other users photos. 
+Pictr is a Flickr clone, a social media application with a strong focus on the art of photography. Users can share, tag, like, and comment with other users photos. 
 
 
 ### 1. Hosting on Heroku (11/17/2021)
