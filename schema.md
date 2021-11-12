@@ -11,7 +11,6 @@
 | updated at      | datetime  | not null                        |
 
 
-***
 ### Posts
 
 ***
@@ -23,3 +22,15 @@
 | body        | string    | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
+
+
+### Favorites
+
+***
+| column name 	| data type 	| details           	|
+|-------------	|-----------	|-------------------	|
+| id          	| integer   	| primary key       	|
+| post_id     	| integer   	| not null, indexed 	|
+| user_id     	| integer   	| not null, indexed 	|
+| created_at  	| datetime  	| not null          	|
+| updated_at  	| datetime  	| not null          	|
