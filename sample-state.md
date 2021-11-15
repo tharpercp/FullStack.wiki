@@ -38,7 +38,7 @@
            userId: 2,
            body: "Check out my new cat album!"
         }
-    }
+    },
     comments: {
           1: {
              id: 1,
@@ -50,7 +50,7 @@
              photo_id: 2,
              body: "What a gorgeous photo!"
           }
-    }
+    },
     tags: {
        1: {
            id: 1,
@@ -58,7 +58,7 @@
            user_id: 1,
            post_id: 1,
           }
-    }
+    },
   errors: {
     login: ["Incorrect username/password combination"],
     postPhotoForm: ["Photos must have a comment body"],
