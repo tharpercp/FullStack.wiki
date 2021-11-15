@@ -10,8 +10,8 @@
 | created at      | datetime  | not null                        |
 | updated at      | datetime  | not null                        |
 
-*index on `username, unique: true`
-*index on `session_token, unique: true`
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
 
 ### Photos
@@ -26,7 +26,7 @@
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
 
-*`author_id` references `users`
+* `author_id` references `users`
 * index on `author_id`
 
 ### Albums
@@ -35,10 +35,12 @@
 | column name 	| data type 	| details           	|
 |-------------	|-----------	|-------------------	|
 | id          	| integer   	| primary key       	|
-|      	        | integer   	| not null, indexed 	|
 | user_id     	| integer   	| not null, indexed 	|
 | created_at  	| datetime  	| not null          	|
 | updated_at  	| datetime  	| not null          	|
+
+* each album will belong to a `user_id`
+* index on `user_id`
 
 
 ### Comments
@@ -54,6 +56,9 @@
 | created_at  	| datetime  	| not null          	|
 | updated_at  	| datetime  	| not null          	|
 
+* a user post may have many comments
+* all comments belong to one `post_id`
+* index on `commenter_id` and `post_id`
 
 ### Tags
 
@@ -62,8 +67,11 @@
 | column name 	| data type 	| details           	|
 |-------------	|-----------	|-------------------	|
 | id          	| integer   	| primary key       	|
-| body        	| string    	| not null          	|
+| tag_name      | string    	| not null          	|
 | user_id     	| integer   	| not null, indexed 	|
 | post_id     	| integer   	| not null, indexed 	|
 | created_at  	| datetime  	| not null          	|
 | updated_at  	| datetime  	| not null          	|
+
+* index on `user_id` and `post_id`
+
