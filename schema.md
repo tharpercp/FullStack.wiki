@@ -36,6 +36,7 @@
 |-------------	|-----------	|-------------------	|
 | id          	| integer   	| primary key       	|
 | user_id     	| integer   	| not null, indexed 	|
+| body          | string        | not null
 | created_at  	| datetime  	| not null          	|
 | updated_at  	| datetime  	| not null          	|
 
