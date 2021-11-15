@@ -2,7 +2,7 @@
 
 {
   entities: {
-    Photos: {
+    photos: {
       1: {
         id: 1,
         img_link: `www.pictr.com/cat/1.jpg`, 
