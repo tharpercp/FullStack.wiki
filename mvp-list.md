@@ -14,7 +14,7 @@ Pictr is a Flickr clone, a social media application with a strong focus on the a
 
 ### 3. Photos & Albums (11/20/2021, 2 days)
 
-* Logged in users can create, destroy, update, and view uploaded photos. 
+* Logged in users can create, read, update, and destroy uploaded photos. 
 * Photos can be organized into albums
 * Users can look up photos or albums by user or tag
 
