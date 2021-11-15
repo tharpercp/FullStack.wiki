@@ -11,7 +11,7 @@
 | updated at      | datetime  | not null                        |
 
 
-### Posts
+### Photos
 
 ***
 | column name | data type | details           |
@@ -24,19 +24,33 @@
 | updated_at  | datetime  | not null          |
 
 
-### Favorites
+### Albums
 
 ***
 | column name 	| data type 	| details           	|
 |-------------	|-----------	|-------------------	|
 | id          	| integer   	| primary key       	|
-| post_id     	| integer   	| not null, indexed 	|
+|      	| integer   	| not null, indexed 	|
 | user_id     	| integer   	| not null, indexed 	|
 | created_at  	| datetime  	| not null          	|
 | updated_at  	| datetime  	| not null          	|
 
 
 ### Comments
+
+***
+
+| column name 	| data type 	| details           	|
+|-------------	|-----------	|-------------------	|
+| id          	| integer   	| primary key       	|
+| body        	| string    	| not null          	|
+| commenter_id  | integer   	| not null, indexed 	|
+| post_id     	| integer   	| not null, indexed 	|
+| created_at  	| datetime  	| not null          	|
+| updated_at  	| datetime  	| not null          	|
+
+
+### Tags
 
 ***
 
