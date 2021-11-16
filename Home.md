@@ -8,3 +8,5 @@ Pictr is a photo sharing platform with a strong focus on the art of photography.
 * [DB Schema](https://github.com/tharpercp/FullStack/wiki/schema)
 
 * [Sample State](https://github.com/tharpercp/FullStack/wiki/sample-state)
+
+* [Frontend](https://github.com/tharpercp/FullStack/wiki/Frontend-Routes)
