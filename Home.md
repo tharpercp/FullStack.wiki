@@ -1,4 +1,4 @@
-Pictr is a photosharing platform with a strong focus on the art of photography. 
+Pictr is a photo sharing platform with a strong focus on the art of photography. 
 
 # Pictr Design Documents 
 
