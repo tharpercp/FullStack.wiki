@@ -7,19 +7,19 @@
         id: 1,
         imgLink: `www.pictr.com/cat/1.jpg`, 
         body: "Check out this cool cat!",
-        authorId: 11,
+        userId: 11,
       },
       2: {
         id: 2,
         imgLink: `www.pictr.com/dog/1.jpg`,
         body: "My new dog fido",
-        authorId: 25,
+        userId: 25,
       },
       3: {
         id: 3,
         imgLink: `www.pictr.com/sunset/1.jpg`,
         body: "What a beautiful sunset",
-        authorId: 11,
+        userId: 11,
       }
     },
     users: {
@@ -56,7 +56,7 @@
            id: 1,
            tagName: "cat",
            userId: 1,
-           postId: 1,
+           photoId: 1,
           }
     },
   errors: {
