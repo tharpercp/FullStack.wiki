@@ -59,7 +59,7 @@
 | `id`          | integer   	| primary key       	|
 | `body`        | string    	| not null          	|
 | `commenter_id`| integer   	| not null, indexed 	|
-| `post_id`     | integer   	| not null, indexed 	|
+| `photo_id`    | integer   	| not null, indexed 	|
 | `created_at`  | datetime  	| not null          	|
 | `updated_at`  | datetime  	| not null          	|
 
