@@ -12,25 +12,27 @@ Pictr is a Flickr clone, a social media application with a strong focus on the a
 * Users will have access to posting and starring photos
 * Users can interact by commenting or sharing others posts
 
-### 3. Photos & Albums (11/20/2021, 2 days)
+### 3. Photos(11/20/2021, 1 day)
 
-* Logged in users can create, read, update, and destroy uploaded photos. 
-* Photos can be organized into albums
-* Users can look up photos or albums by user or tag
+* Logged in users can create, read, update, and destroy photos. 
+* Users can search photos by tag
 
+### 4. Albums (11/21/2021, 1 day)
+* Albums contain collections of photographs
+* Users can create, read, update, and destroy albums. 
 
-### 4. Comments (11/24/2021, 2 days)
+### 5. Comments (11/24/2021, 2 days)
 
 * Logged in users can leave comments on photos or albums
 * Comments create notifications for the user who owns the photo
 * Users can respond to their comments
 
-### 5. Tags (11/26/2021, 1 day)
+### 6. Tags (11/26/2021, 1 day)
 *  Tags can be added to photos or albums during upload
 *  Tags can be used as a search tool
  
 
-### 6. Production README (11/27/2021, 0.5 days)
+### 7. Production README (11/27/2021, 0.5 days)
 
 
 
