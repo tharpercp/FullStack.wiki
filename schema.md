@@ -72,7 +72,7 @@
 | column name 	| data type 	| details           	|
 |-------------	|-----------	|-------------------	|
 | `id`          | integer   	| primary key       	|
-| `tag_name`    | string    	| not null          	|
+| `name`    | string    	| not null          	|
 | `user_id`     | integer   	| not null, indexed 	|
 | `photo_id`     | integer   	| not null, indexed 	|
 | `created_at`  | datetime  	| not null          	|
