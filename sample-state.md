@@ -43,12 +43,14 @@
           1: {
              id: 1,
              photoId: 1, 
-             body: "Your cat looks so cute!"
+             body: "Your cat looks so cute!",
+             userId: 2,
           }
           2: {
              id: 2,
              photoId: 2,
-             body: "What a gorgeous photo!"
+             body: "What a gorgeous photo!",
+             userId: 5,
           }
     },
     tags: {
