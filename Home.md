@@ -1,4 +1,4 @@
-Pictr is a photo sharing platform with a strong focus on the art of photography. 
+Welcome to my homepage for Pictr, a Flickr clone. Below you will find links to my various design documents.  
 
 # Pictr Design Documents 
 
