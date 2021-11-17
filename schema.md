@@ -12,6 +12,9 @@
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
+* `has_many albums`
+* `has_many photos`
+
 
 
 ### Photos
@@ -28,6 +31,8 @@
 
 * `author_id` references `users`
 * index on `author_id`
+* `belongs_to user`
+* `has_many comments`
 
 ### Albums
 
@@ -42,6 +47,7 @@
 
 * each album will belong to a `user_id`
 * index on `user_id`
+* `belongs_to user`
 
 
 ### Comments
@@ -60,6 +66,7 @@
 * a user post may have many comments
 * all comments belong to one `post_id`
 * index on `commenter_id` and `post_id`
+* `belongs_to photo`
 
 ### Tags
 
@@ -74,5 +81,6 @@
 | `created_at`  | datetime  	| not null          	|
 | `updated_at`  | datetime  	| not null          	|
 
-* index on `user_id` and `post_id`
+* index on `user_id`
+* index on `post_id`
 
