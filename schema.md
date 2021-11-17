@@ -1,4 +1,4 @@
-### Users
+### users
 
 ***
 | column name      | data type | details                         |
@@ -17,7 +17,7 @@
 
 
 
-### Photos
+### photos
 
 ***
 | column name | data type | details           |
@@ -34,7 +34,7 @@
 * `belongs_to user`
 * `has_many comments`
 
-### Albums
+### albums
 
 ***
 | column name 	| data type 	| details           	|
@@ -50,7 +50,7 @@
 * `belongs_to user`
 
 
-### Comments
+### comments
 
 ***
 
@@ -68,7 +68,7 @@
 * index on `commenter_id` and `post_id`
 * `belongs_to photo`
 
-### Tags
+### tags
 
 ***
 
