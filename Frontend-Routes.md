@@ -8,34 +8,32 @@
 
 * `/feed`
   * ` PhotoIndex`
-
     * `PhotoIndexItem`
+  * `NavForm`
+    * `AccountForm`
 
-* `/users/:userId`
-  * `ProfileComponent`
-
-  * `PhotoIndex`
-
-    * `PhotoIndexItem`
-
-  * `AlbumIndex`
-
-    * `AlbumIndexItem`
 
 * `/photos/new`
-  * `PhotoForm`
+  * `UploadForm`
+  * `PhotoOptionIndex`
+    * `PhotoOptionItem`
+
 
 * `/alubms/new`
   * `AlbumForm`
+  * `AlbumOptionIndex`
+    * `AlbumOptionItem`
 
 * `/photos/:photoId`
-  * `PhotoShow`
+  * `Photos`
+  * `CommentsIndex`
+    * `CommentsIndexItem`
+ * `StatsIndex`
+  * `CommentCount`
+  * `ViewCount`
 
 * `/alubums/:albumId`
   * `AlbumShow`
+  * `PhotoIndex`
+    * `PhotoIndexItem
 
-* `/photos/:photoId/edit`
-  * `PhotoForm`
-
-* `/albums/:albumId/edit`
-  * `AlbumForm`
