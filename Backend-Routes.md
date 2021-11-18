@@ -1,11 +1,9 @@
-# Backend Routes
-
 ## HTML
 ***
 
 * `GET /` - `StaticPagesController#root`
 
-# API Endpoints
+## API Endpoints
 ***
 
 **`users`**
