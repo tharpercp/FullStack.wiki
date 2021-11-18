@@ -35,5 +35,5 @@
 * `/alubums/:albumId`
   * `AlbumShow`
   * `PhotoIndex`
-    * `PhotoIndexItem
+    * `PhotoIndexItem`
 
