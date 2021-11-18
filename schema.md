@@ -1,4 +1,4 @@
-### users
+### `users`
 
 ***
 | column name      | data type | details                         |
@@ -17,15 +17,16 @@
 
 
 
-### photos
+### `photos`
 
 ***
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | `id`        | integer   | primary key       |
 | `img_link`  | string    | not null          |
-| `user_id` | integer   | not null, indexed |
+| `user_id`   | integer   | not null, indexed |
 | `body`      | string    | not null          |
+| `album_id   | integer   | indexed           |
 | `created_at`| datetime  | not null          |
 | `updated_at`| datetime  | not null          |
 
@@ -33,7 +34,7 @@
 * `belongs_to user`
 * `has_many comments`
 
-### albums
+### `albums`
 
 ***
 | column name 	| data type 	| details           	|
@@ -49,7 +50,7 @@
 * `belongs_to user`
 
 
-### comments
+### `comments`
 
 ***
 
@@ -65,7 +66,7 @@
 * index on `user_id` and `photo_id`
 * `belongs_to photo`
 
-### tags
+### `tags`
 
 ***
 
