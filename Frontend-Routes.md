@@ -28,9 +28,9 @@
   * `Photos`
   * `CommentsIndex`
     * `CommentsIndexItem`
- * `StatsIndex`
-  * `CommentCount`
-  * `ViewCount`
+  * `StatsIndex`
+    * `CommentCount`
+    * `ViewCount`
 
 * `/alubums/:albumId`
   * `AlbumShow`
