@@ -25,9 +25,9 @@
     * `AlbumOptionItem`
 
 * `/photos/:photoId`
-  * `Photos`
-  * `CommentsIndex`
-    * `CommentsIndexItem`
+  * `Photo`
+  * `CommentIndex`
+    * `CommentIndexItem`
   * `StatsIndex`
     * `CommentCount`
     * `ViewCount`
