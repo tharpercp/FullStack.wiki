@@ -56,7 +56,7 @@
     tags: {
        1: {
            id: 1,
-           tagName: "cat",
+           name: "cat",
            userId: 1,
            photoId: 1,
           }
