@@ -18,8 +18,8 @@
 **`photos`**
 
 * `GET /api/photos` - returns all photos
-* `GET /api/photos/:id` - returns a specific photo
-* `POST /api/photos/` - create photo
+* `GET /api/photos/:id` - returns a specific photo with comments
+* `POST /api/photos/` - upload a photo with options to add tags or a comment. 
 
 **`albums`**
 
@@ -28,6 +28,7 @@
 
 **`comments`**
 
+* `GET /api/comments/` - returns all comments belonging to a photo. 
 * `POST /api/comments` - create a comment
 * `DELETE /api/comments/:id` - delete a comment
 
