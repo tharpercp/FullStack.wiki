@@ -33,6 +33,7 @@
 * index on `user_id`
 * `belongs_to user`
 * `has_many comments`
+* `has_many tags through photo_tags`
 
 ### `albums`
 
@@ -81,6 +82,7 @@
 
 * index on `user_id`
 * `belongs_to user`
+* `has_many photos through photo_tags`
 
 ### `photo_tags`
 
