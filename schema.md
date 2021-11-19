@@ -86,7 +86,7 @@
 
 | column name 	| data type 	| details           	|
 |-------------	|-----------	|-------------------	|
-| id            | integer       | primary key           |
+| `id `         | integer       | primary key           |
 | `tag_id`      | integer   	| not null              |
 | `photo_id`    | integer    	| not null          	|
 | `created_at`  | datetime  	| not null          	|
