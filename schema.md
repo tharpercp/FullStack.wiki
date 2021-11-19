@@ -26,7 +26,7 @@
 | `img_link`  | string    | not null          |
 | `user_id`   | integer   | not null, indexed |
 | `body`      | string    | not null          |
-| `album_id   | integer   | indexed           |
+| `album_id`  | integer   | indexed           |
 | `created_at`| datetime  | not null          |
 | `updated_at`| datetime  | not null          |
 
