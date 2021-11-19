@@ -73,12 +73,22 @@
 | column name 	| data type 	| details           	|
 |-------------	|-----------	|-------------------	|
 | `id`          | integer   	| primary key       	|
-| `name`    | string    	| not null          	|
+| `name`        | string    	| not null          	|
 | `user_id`     | integer   	| not null, indexed 	|
-| `photo_id`     | integer   	| not null, indexed 	|
 | `created_at`  | datetime  	| not null          	|
 | `updated_at`  | datetime  	| not null          	|
 
 * index on `user_id`
-* index on `photo_id`
+
+### `photo_tags`
+
+***
+
+| column name 	| data type 	| details           	|
+|-------------	|-----------	|-------------------	|
+| id            | integer       | primary key           |
+| `tag_id`      | integer   	| not null              |
+| `photo_id`    | integer    	| not null          	|
+| `created_at`  | datetime  	| not null          	|
+| `updated_at`  | datetime  	| not null          	|
 
