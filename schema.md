@@ -65,6 +65,7 @@
 
 * index on `user_id` and `photo_id`
 * `belongs_to photo`
+* `belongs_to user`
 
 ### `tags`
 
@@ -79,6 +80,7 @@
 | `updated_at`  | datetime  	| not null          	|
 
 * index on `user_id`
+* `belongs_to user`
 
 ### `photo_tags`
 
