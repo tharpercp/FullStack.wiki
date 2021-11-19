@@ -12,7 +12,7 @@
 
 **`session`**
 
-* `POST /api/session` - log in
+* `POST /api/session` - log in and return user object
 * `DELETE /api/session` - log out
 
 **`photos`**
