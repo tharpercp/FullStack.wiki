@@ -18,7 +18,6 @@
   * `UploadForm`
   * `PhotoOptionIndex`
     * `PhotoOptionItem`
-
   * `NavbarIndex`
     * `AccountIndex`
 
@@ -43,7 +42,6 @@
   * `AlbumIndex`
     * `PhotoIndex`
       * `PhotoIndexItem`
-
   * `NavbarIndex`
     * `AccountIndex`
 
