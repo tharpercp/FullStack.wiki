@@ -25,21 +25,18 @@
 * `/alubms/new`
   * `AlbumForm`
   * `AlbumOptionIndex`
-    * `AlbumOptionItem`
   * `NavbarIndex`
     * `AccountIndex`
 
 * `/photos/:photoId`
   * `PhotoIndex`
   * `CommentIndex`
-    * `CommentIndexItem`
   * `StatsIndex`
-    * `StatsIndexItem`
   * `NavbarIndex`
     * `AccountIndex`
 
 * `/alubums/:albumId`
-  * `AlbumIndex`
+  * `Album`
     * `PhotoIndex`
       * `PhotoIndexItem`
   * `NavbarIndex`
