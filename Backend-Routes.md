@@ -29,7 +29,7 @@
 
 **`comments`**
 
-* `GET /api/comments/` - returns all comments belonging to a photo. 
+* `GET /api/photos/:photo_id/comments/` - returns all comments belonging to a photo. 
 * `POST /api/comments` - create a comment
 * `DELETE /api/comments/:id` - delete a comment
 
