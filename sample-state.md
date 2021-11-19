@@ -8,18 +8,21 @@
         imgLink: `www.pictr.com/cat/1.jpg`, 
         body: "Check out this cool cat!",
         userId: 11,
+        tagIds: [1, 3, 6, 7],
       },
       2: {
         id: 2,
         imgLink: `www.pictr.com/dog/1.jpg`,
         body: "My new dog fido",
         userId: 25,
+        tagIds: [4, 5, 6],
       },
       3: {
         id: 3,
         imgLink: `www.pictr.com/sunset/1.jpg`,
         body: "What a beautiful sunset",
         userId: 11,
+        tagIds: [1],
       }
     },
     users: {
@@ -58,7 +61,7 @@
            id: 1,
            name: "cat",
            userId: 1,
-           photoId: 1,
+           photoIds: [1, 2, 3]
           }
     },
   errors: {
