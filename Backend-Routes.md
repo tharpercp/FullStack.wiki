@@ -17,13 +17,14 @@
 
 **`photos`**
 
-* `GET /api/photos` - returns all photos
-* `GET /api/photos/:id` - returns a specific photo with comments, and user comments
-* `POST /api/photos/` - upload a photo with options to add tags or a comment. 
+* `GET /api/photos` - returns all photos and users who posted them
+* `GET /api/photos/:id` - returns a specific photo with comments, and users who posted the comments
+* `POST /api/photos/` - upload a photo with options to add tags or a comment
 
 **`albums`**
 
 * `GET /api/albums` - returns all albums
+* `GET /api/albums/:id` - returns the album and all of the photos associated with it 
 * `POST /api/albums/` - create album
 
 **`comments`**
