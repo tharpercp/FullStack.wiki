@@ -92,3 +92,6 @@
 | `created_at`  | datetime  	| not null          	|
 | `updated_at`  | datetime  	| not null          	|
 
+* `belongs_to tag`
+* `belongs_to photo`
+
