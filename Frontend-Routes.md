@@ -9,8 +9,10 @@
 * `/feed`
   * ` PhotoIndex`
     * `PhotoIndexItem`
-  * `NavForm`
-    * `AccountForm`
+  * `NavbarIndex`
+    * `NavbarIndexItem`
+    * `AccountIndex`
+      * `AccountIndexItem`
 
 
 * `/photos/new`
@@ -25,15 +27,14 @@
     * `AlbumOptionItem`
 
 * `/photos/:photoId`
-  * `Photo`
+  * `PhotoIndex`
   * `CommentIndex`
     * `CommentIndexItem`
   * `StatsIndex`
-    * `CommentCount`
-    * `ViewCount`
+    * `StatsIndexItem`
 
 * `/alubums/:albumId`
-  * `AlbumShow`
-  * `PhotoIndex`
-    * `PhotoIndexItem`
+  * `AlbumIndex`
+    * `PhotoIndex`
+      * `PhotoIndexItem`
 
