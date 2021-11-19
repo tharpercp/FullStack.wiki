@@ -10,9 +10,8 @@
   * ` PhotoIndex`
     * `PhotoIndexItem`
   * `NavbarIndex`
-    * `NavbarIndexItem`
     * `AccountIndex`
-      * `AccountIndexItem`
+ 
 
 
 * `/photos/new`
@@ -20,11 +19,16 @@
   * `PhotoOptionIndex`
     * `PhotoOptionItem`
 
+  * `NavbarIndex`
+    * `AccountIndex`
+
 
 * `/alubms/new`
   * `AlbumForm`
   * `AlbumOptionIndex`
     * `AlbumOptionItem`
+  * `NavbarIndex`
+    * `AccountIndex`
 
 * `/photos/:photoId`
   * `PhotoIndex`
@@ -32,9 +36,14 @@
     * `CommentIndexItem`
   * `StatsIndex`
     * `StatsIndexItem`
+  * `NavbarIndex`
+    * `AccountIndex`
 
 * `/alubums/:albumId`
   * `AlbumIndex`
     * `PhotoIndex`
       * `PhotoIndexItem`
+
+  * `NavbarIndex`
+    * `AccountIndex`
 
