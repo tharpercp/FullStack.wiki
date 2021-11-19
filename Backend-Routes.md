@@ -18,7 +18,7 @@
 **`photos`**
 
 * `GET /api/photos` - returns all photos
-* `GET /api/photos/:id` - returns a specific photo with comments
+* `GET /api/photos/:id` - returns a specific photo with comments, and user comments
 * `POST /api/photos/` - upload a photo with options to add tags or a comment. 
 
 **`albums`**
