@@ -2,7 +2,7 @@ Welcome to my homepage for Pictr, a Flickr clone. Below you will find links to m
 
 # Pictr Design Documents 
 
-[Live Page](www.google.com)
+[Live Page](https://git.heroku.com/tyler-pictr.git)
 
 
 * [MVP List](https://github.com/tharpercp/FullStack/wiki/mvp-list)
